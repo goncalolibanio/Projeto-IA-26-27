@@ -24,7 +24,6 @@ o custo médio associado aos erros de classificação.
 - Pandas
 - Matplotlib
 - Scikit-learn
-- IPyWidgets
 - Jupyter Notebook
 
 ## 📂 Estrutura do projeto
